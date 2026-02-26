@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x /home/mickrobot/dora_project/dds_communication/build.sh && bash build.sh 2>&1)",
+      "Bash(LD_LIBRARY_PATH=/opt/ros/humble/lib stdbuf -oL ./build/dds_publisher)"
+    ]
+  }
+}

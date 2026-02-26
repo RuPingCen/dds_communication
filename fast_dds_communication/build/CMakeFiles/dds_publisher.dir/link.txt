@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/dds_publisher.dir/dds_publisher.cpp.o -o dds_publisher   -L/opt/ros/humble/lib  -Wl,-rpath,/opt/ros/humble/lib -lfastrtps -lfastcdr 
